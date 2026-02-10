@@ -7,7 +7,7 @@ public class GuessNumber {
         PrintStream out = System.out;
 
         int points = 100;
-        int number = (int) (Math.random()*100);
+        int number = (int) (Math.random()*100) + 1;
         out.println("I have picked a number between 1 and 100.");
 
         while(points>0){
